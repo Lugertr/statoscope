@@ -1,0 +1,8 @@
+{
+  "validate": {
+    "plugins": ["@statoscope/stats-validator-plugin-webpack"],
+    "rules": {
+      "@statoscope/stats-validator-plugin-webpack/no-packages-dups": ["error"]
+    }
+  }
+}
